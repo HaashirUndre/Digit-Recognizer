@@ -2,7 +2,7 @@
 
 Draw a digit (0-9) on the canvas and a CNN predicts what you wrote, with confidence scores for every digit.
 
-  **Live demo:** _add your Streamlit link here_
+  **Live demo:** digit-recognizer-main.streamlit.app
 
 ## How it works
 - A small CNN (2 conv layers, ~35k parameters) trained on the MNIST dataset
